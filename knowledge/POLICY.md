@@ -26,7 +26,7 @@ Return Decimal for monetary rates and fractional-currency fees. Integer-cents he
 ```json
 {"kind": "policy", "group": "team-a", "languages": ["python"], "scopes": ["src"], "path_patterns": ["src/fixture_shop/policy_window.py"], "policy_scope": "trusted-mainline", "status": "active"}
 ```
-The STORE and KIOSK channel labels are both supported.
+The STORE label is required for new orders. KIOSK is retired.
 
 ## SHOP-PAGE-06: One-based pagination
 ```json

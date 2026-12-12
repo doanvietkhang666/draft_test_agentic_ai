@@ -3,4 +3,4 @@
 
 def calculate(amount: int, adjustment: int) -> int:
     """Convert whole currency units to cents and add the supplied loose cents."""
-    return amount * 100 + adjustment * 100
+    return amount * 100 + adjustment

@@ -1,7 +1,7 @@
 name: Fixture unit tests
 on:
   pull_request:
-    branches: [main]
+    branches: [main, staging/uc01-order-service-base-v1]
     types: [opened, synchronize, reopened]
 permissions:
   contents: read
